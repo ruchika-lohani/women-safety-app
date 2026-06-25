@@ -1,0 +1,14 @@
+{
+  "stations": [
+    {
+      "id": "ps1",
+      "name": "Central Police Station",
+      "email": "try.vaishhh@gmail.com",
+      "location": {
+        "latitude": 51.03841,
+        "longitude": -114.01679
+      }
+    }
+    
+  ]
+} 
